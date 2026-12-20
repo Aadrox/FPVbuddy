@@ -1,3 +1,21 @@
+## FPVbuddy EN ESPAÑOL 🗣️🗣️🗣️🔥🔥🔥🇪🇸🇪🇸🇪🇸🇪🇸🇪🇸🇪🇸🇪🇸🇪🇸🇪🇸🇪🇸🇪🇸🇪🇸🇪🇸🇪🇸🇪🇸🇪🇸🇪🇸🇪🇸🔥🔥🔥
+
+FPVbuddy es una app minimalista y de código abierto para Android pensada como compañera de bolsillo para pilotos de drones FPV y de cámara. Comprueba en segundos si hace buen día para volar, gestiona tu flota y guarda tus spots favoritos — sin anuncios y sin necesidad de crear cuentas.
+
+## Hoja de ruta (Roadmap)
+- Mapa interactivo para elegir coordenadas pinchando en el mapa en vez de escribir latitud y longitud a mano, que es un coñazo sinceramente.
+- Wiki con tutoriales y scripts Lua para tu EdgeTX según tus drones y tu tipo de vuelo.
+- Colores chulos y más personalización porque sí.
+- Más idiomas.
+- Añadir más soporte fuera de España y Europa.
+- Ni idea.
+- Conversión de unidades métricas a imperiales pronto.
+
+## Instalación
+- Clona o descarga el código.
+- Ábrelo en Android Studio y rézale a los dioses de Gradle.
+- Compila, busca el APK enterrado en algún rincón de `app/build/outputs/` e instálalo.
+
 
 # FPVbuddy
 
@@ -12,11 +30,13 @@ FPVbuddy is a minimalist, open-source Android companion app for FPV and camera d
 
 - Fancy colours and more customitation because yes
 
-- More langugages
+- More languages
 
 - Adding more support outside Spain and Europe
 
 - Dunno
+
+- Conversion from metric to Freedom units soon
 
 
 ## Installation
